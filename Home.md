@@ -1,4 +1,4 @@
-Welcome to the RegistroAndroid wiki!
+#Welcome to the RegistroAndroid wiki!
 
 #RegistroAndroid ![under development](https://raw.githubusercontent.com/rdgmus/Luxemburg/master/images/under%20development.png)
 
