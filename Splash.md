@@ -5,7 +5,14 @@
 ###Registro Elettronico per Android: Platform 4.4.2 API level 19
 
 
-##Splash.java
+##Splash
+>###JAVA:
+Splash.java
+
+>###LAYOUT:
+activity_splash.xml
+
+>###Attività principale richiamata alla partenza dell'applicazione, Splash.java crea  un ```MediaPlayer```, un ```ImageButton``` e una variabile ```Boolean``` inizializzata a ```false```.
 
 ```java
 
