@@ -29,8 +29,14 @@ import android.view.View;
 import android.widget.ImageButton;
 
 
-public class Splash extends Activity {
+public class Splash extends Activity {```
+>Splash.java crea  un ```MediaPlayer```, un ```ImageButton``` e una variabile ```Boolean``` inizializzata a ```false```.
+Viene poi richiamata ```onCreate() {}``` che linka il codice java al layout ```activity_splash.xml``` tramite identificativo di risorsa ```R.layout.activity_splash``` (il file ```R.java```creato automaticamente dall`ide fa da ponte tra il codice java _[controller]_ e l'aspetto visuale dell'applicativo _[view]_)
 
+###_Non manomettere mai! i files nella cartella ```gen/```_ tra cui R.java
+
+
+```java
   MediaPlayer splash_song;
   ImageButton startButton;
   Boolean started = false;
