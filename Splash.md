@@ -136,6 +136,7 @@ Nel file xml la chiave cercata ```music``` il cui valore di default è ```TRUE``
     if (music)
       splash_song.start();
 ```
+In definitiva la musica di sottofondo parte per default...ma può essere spenta consultando il menù.
 ***
 ##2. ImageButton startButton:
 
