@@ -6,6 +6,6 @@ Welcome to the RegistroAndroid wiki!
 
 ###Registro Elettronico per Android: Platform 4.4.2 API level 19
 
-[Splash.java](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
+####[Splash](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
 
 
