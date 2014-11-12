@@ -13,7 +13,7 @@
 ```
 >###java:
 
-###[Splash.java](src/it/keyorchestra/registrowebapp/Splash.java)
+###[Splash.java](https://raw.githubusercontent.com/rdgmus/RegistroAndroid/master/src/it/keyorchestra/registrowebapp/Splash.java)
 
 >###layout:
 
