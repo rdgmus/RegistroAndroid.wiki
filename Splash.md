@@ -62,7 +62,7 @@ public class Splash extends Activity {
 ```
 
 >###=> Viene poi richiamata ```onCreate() {}``` che linka il codice java al layout ```activity_splash.xml``` tramite identificativo di risorsa ```R.layout.activity_splash```
-####(il file ```R.java```creato automaticamente dall`ide fa da ponte tra il codice java _[controller]_ e l'aspetto visuale dell'applicativo _[view]_ tramite gli *id* contenuti in questo file.)
+####{_il file ```R.java```creato automaticamente dall`ide fa da ponte tra il codice java _[controller]_ e l'aspetto visuale dell'applicativo _[view]_ tramite gli *id* contenuti in questo file_}
 
 ###_Non manomettere mai! i files nella cartella ```gen/```_ tra cui R.java
 
@@ -72,7 +72,8 @@ public class Splash extends Activity {
     super.onCreate(savedInstanceState);
     setContentView(R.layout.activity_splash);
 ```
->###Viene quindi inizializzata la risorsa ```MediaPLayer```...
+>###Viene quindi inizializzata la risorsa ```MediaPLayer - raw/splash_sound_3.mp3``` e tramite il ```PreferenceManager``` si controlla se la preferenza è ```true``` nel qual caso fa partire la musica iniziale.
+>###Questa preferenza puo essere, come tutte le altre, settata da un apposito menu preferenze che analizzeremo in seguito.
 
 ```java
     splash_song = MediaPlayer.create(Splash.this, R.raw.splash_sound_3);
@@ -82,6 +83,9 @@ public class Splash extends Activity {
     Boolean music = getPrefs.getBoolean("music", true);
     if (music)
       splash_song.start();
+```
+
+```java
     startButton = (ImageButton) findViewById(R.id.imageButtonStart);
     startButton.setOnClickListener(new View.OnClickListener() {
 
