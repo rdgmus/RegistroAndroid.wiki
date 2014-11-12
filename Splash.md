@@ -5,12 +5,13 @@
 ###Registro Elettronico per Android: Platform 4.4.2 API level 19
 
 
-#Splash
->###JAVA:
+#Splash  
+Analisi del codice:
+>###java:
 
 ###Splash.java
 
->###LAYOUT:
+>###layout:
 
 ###activity_splash.xml
 
@@ -126,7 +127,10 @@ Nel file xml la chiave cercata ```music``` il cui valore di default è ```TRUE``
     android:summary="Splash sound on/off"
     android:title="Music" />
 ```
+####1.3.1. raw/
 ![raw/](images/raw.png)
+
+###1.3.2. Splash.java
 ```java
     splash_song = MediaPlayer.create(Splash.this, R.raw.splash_sound_3);
 
