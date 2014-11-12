@@ -5,7 +5,7 @@
 
 
 ###Registro Elettronico per Android: Platform 4.4.2 API level 19
-
-####[Splash](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
+##Index:
+####1. [Splash](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
 
 
