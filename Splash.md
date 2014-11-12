@@ -126,7 +126,7 @@ Nel file xml la chiave cercata ```music``` il cui valore di default è ```TRUE``
     android:summary="Splash sound on/off"
     android:title="Music" />
 ```
-
+![raw/](images/raw.png)
 ```java
     splash_song = MediaPlayer.create(Splash.this, R.raw.splash_sound_3);
 
