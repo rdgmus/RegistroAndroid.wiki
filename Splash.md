@@ -79,7 +79,7 @@ public class Splash extends Activity {
 >###{_Questa preferenza puo essere, come tutte le altre, settata da un apposito menu preferenze che analizzeremo in seguito_}
 
 
-###AndroidManifest.xml (estratto)
+###1.1. AndroidManifest.xml (estratto)
 L`attività presente nel manifesto.
 ```xml
 
@@ -94,7 +94,7 @@ L`attività presente nel manifesto.
 </activity>
 
 ```
-###Activity: Prefs.java
+###1.2. Activity: Prefs.java
 L`attività , codice java punta a ```prefs.xml```
 
 ```java
@@ -115,7 +115,7 @@ public class Prefs extends PreferenceActivity {
 }
 
 ```
-###res/xml/prefs.xml (estratto)
+###1.3. res/xml/prefs.xml (estratto)
 Nel file xml la chiave cercata ```music``` il cui valore di default è ```TRUE```
 
 ```xml
