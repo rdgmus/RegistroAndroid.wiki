@@ -78,6 +78,54 @@ public class Splash extends Activity {
 
 >###{_Questa preferenza puo essere, come tutte le altre, settata da un apposito menu preferenze che analizzeremo in seguito_}
 
+
+###AndroidManifest.xml (estratto)
+L`attività presente nel manifesto.
+```xml
+
+<activity
+    android:name="it.keyorchestra.registrowebapp.Prefs"
+    android:label="@string/app_name" >
+    <intent-filter>
+        <action android:name="it.keyorchestra.registrowebapp.PREFS" />
+
+        <category android:name="android.intent.category.DEFAULT" />
+    </intent-filter>
+</activity>
+
+```
+###Activity: Prefs.java
+L`attività , codice java punta a ```prefs.xml```
+
+```java
+package it.keyorchestra.registrowebapp;
+
+import android.os.Bundle;
+import android.preference.PreferenceActivity;
+
+public class Prefs extends PreferenceActivity {
+
+  @Override
+  protected void onCreate(Bundle savedInstanceState) {
+    // TODO Auto-generated method stub
+    super.onCreate(savedInstanceState);
+    addPreferencesFromResource(R.xml.prefs);
+  }
+
+}
+
+```
+###res/xml/prefs.xml (estratto)
+Nel file xml la chiave cercata ```music``` il cui valore di default è ```TRUE```
+
+```xml
+<CheckBoxPreference
+    android:defaultValue="true"
+    android:key="music"
+    android:summary="Splash sound on/off"
+    android:title="Music" />
+```
+
 ```java
     splash_song = MediaPlayer.create(Splash.this, R.raw.splash_sound_3);
 
