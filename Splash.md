@@ -13,17 +13,17 @@
 ```
 >###java:
 
-###Splash.java
+###[Splash.java](src/it/keyorchestra/registrowebapp/Splash.java)
 
 >###layout:
 
-###activity_splash.xml
+###[activity_splash.xml](res/layout/activity_splash.xml)
 
 ***
 >###Attività principale richiamata alla partenza dell'applicazione, Splash.java crea  un ```MediaPlayer```, un ```ImageButton``` e una variabile ```Boolean``` inizializzata a ```false```.
 ###Il motore di tutte le attività si trova nel file ```AndroidManifest.xml``` dove appunto, l'attività ```Splash.java``` è stata posta quale ```android.intent.action.MAIN``` nella categoria ```android.intent.category.LAUNCHER```, cioè la prima ad essere richiamata alla partenza dell'applicazione.
 
-###AndroidManifest.xml (estratto)
+###[AndroidManifest.xml](AndroidManifest.xml) (estratto)
 
 ```xml
 <activity
@@ -39,7 +39,7 @@
 
 >###Vengono importate varie classi necessarie al runtime dell'applicazione...
 
-###Splash.java
+###[Splash.java](src/it/keyorchestra/registrowebapp/Splash.java)
 ```java
 
 package it.keyorchestra.registrowebapp;
@@ -70,7 +70,7 @@ public class Splash extends Activity {
 >###=> Viene poi richiamata ```onCreate() {}``` che linka il codice java al layout ```activity_splash.xml``` tramite identificativo di risorsa ```R.layout.activity_splash```
 ####{_il file ```R.java```creato automaticamente dall`ide fa da ponte tra il codice java _[controller]_ e l'aspetto visuale dell'applicativo _[view]_ tramite gli *id* contenuti in questo file_}
 
-###_Non manomettere mai! i files nella cartella ```gen/```_ tra cui R.java
+###_Non manomettere mai! i files nella cartella ```gen/```_ tra cui [R.java](gen/it/keyorchestra/registrowebapp/R.java)
 
 ```java
   @Override
@@ -85,7 +85,7 @@ public class Splash extends Activity {
 >###{_Questa preferenza puo essere, come tutte le altre, settata da un apposito menu preferenze che analizzeremo in seguito_}
 
 
-###1.1. AndroidManifest.xml (estratto)
+###1.1. [AndroidManifest.xml](AndroidManifest.xml) (estratto)
 L`attività presente nel manifesto.
 ```xml
 
@@ -100,7 +100,7 @@ L`attività presente nel manifesto.
 </activity>
 
 ```
-###1.2. Activity: Prefs.java
+###1.2. Activity: [Prefs.java](src/it/keyorchestra/registrowebapp/Prefs.java)
 L`attività , codice java punta a ```prefs.xml```
 
 ```java
@@ -121,7 +121,7 @@ public class Prefs extends PreferenceActivity {
 }
 
 ```
-###1.3. res/xml/prefs.xml (estratto)
+###1.3. [res/xml/prefs.xml](res/xml/prefs.xml) (estratto)
 Nel file xml la chiave cercata ```music``` il cui valore di default è ```TRUE```
 
 ```xml
@@ -131,10 +131,10 @@ Nel file xml la chiave cercata ```music``` il cui valore di default è ```TRUE``
     android:summary="Splash sound on/off"
     android:title="Music" />
 ```
-####1.3.1. raw/
+####1.3.1. [res/raw/splash_sound_3.mp3](res/raw/splash_sound_3.mp3)
 ![raw/](images/raw.png)
 
-###1.3.2. Splash.java
+###1.3.2. [Splash.java](src/it/keyorchestra/registrowebapp/Splash.java)
 ```java
     splash_song = MediaPlayer.create(Splash.this, R.raw.splash_sound_3);
 
@@ -169,6 +169,7 @@ inizializzazione e cattura dell`evento ```OnClick() {}```
 
 Imposta la durata della musica iniziale dopo cui rilascia l`attività per richiamare la prima vera e propria attività dell`applicazione.
 
+
 ```java
     Thread timer = new Thread() {
 
@@ -193,14 +194,20 @@ Imposta la durata della musica iniziale dopo cui rilascia l`attività per richia
     timer.start();
 
   }
+```
+##4. onPause(){}
 
+```java
   @Override
   protected void onPause() {
     // TODO Auto-generated method stub
     super.onPause();
     finish();
   }
+```
 
+##5. onCreateOptionsMenu(){}
+```java
   @Override
   public boolean onCreateOptionsMenu(Menu menu) {
     // Inflate the menu; this adds items to the action bar if it is present.
