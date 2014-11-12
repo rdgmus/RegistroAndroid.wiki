@@ -5,7 +5,7 @@
 ###Registro Elettronico per Android: Platform 4.4.2 API level 19
 
 
-##Splash
+#Splash
 >###JAVA:
 
 ###Splash.java
@@ -14,6 +14,7 @@
 
 ###activity_splash.xml
 
+***
 >###Attività principale richiamata alla partenza dell'applicazione, Splash.java crea  un ```MediaPlayer```, un ```ImageButton``` e una variabile ```Boolean``` inizializzata a ```false```.
 ###Il motore di tutte le attività si trova nel file ```AndroidManifest.xml``` dove appunto, l'attività ```Splash.java``` è stata posta quale ```android.intent.action.MAIN``` nella categoria ```android.intent.category.LAUNCHER```, cioè la prima ad essere richiamata alla partenza dell'applicazione.
 
