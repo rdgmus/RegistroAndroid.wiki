@@ -1,3 +1,5 @@
+
+
 #RegistroAndroid ![under development](https://raw.githubusercontent.com/rdgmus/Luxemburg/master/images/under%20development.png)
 
 
@@ -6,7 +8,9 @@
 
 
 #Splash  
-Analisi del codice:
+```ruby
+ Analisi del codice
+```
 >###java:
 
 ###Splash.java
