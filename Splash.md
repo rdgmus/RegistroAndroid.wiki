@@ -72,8 +72,11 @@ public class Splash extends Activity {
     super.onCreate(savedInstanceState);
     setContentView(R.layout.activity_splash);
 ```
+###MediaPlayer splash_song
+
 >###Viene quindi inizializzata la risorsa ```MediaPLayer - raw/splash_sound_3.mp3``` e tramite il ```PreferenceManager``` si controlla se la preferenza è ```true``` nel qual caso fa partire la musica iniziale.
->###Questa preferenza puo essere, come tutte le altre, settata da un apposito menu preferenze che analizzeremo in seguito.
+
+>###{_Questa preferenza puo essere, come tutte le altre, settata da un apposito menu preferenze che analizzeremo in seguito_}
 
 ```java
     splash_song = MediaPlayer.create(Splash.this, R.raw.splash_sound_3);
@@ -84,6 +87,9 @@ public class Splash extends Activity {
     if (music)
       splash_song.start();
 ```
+
+###ImageButton startButton:
+inizializzazione e cattura dell`evento ```OnClick() {}```
 
 ```java
     startButton = (ImageButton) findViewById(R.id.imageButtonStart);
@@ -99,7 +105,12 @@ public class Splash extends Activity {
         startActivity(ourStartingPoint);
       }
     });
+```
+###Thread timer
 
+Imposta la durata della musica iniziale dopo cui rilascia l`attività per richiamare la prima vera e propria attività dell`applicazione.
+
+```java
     Thread timer = new Thread() {
 
       @Override
