@@ -7,13 +7,33 @@
 
 ##Splash
 >###JAVA:
-Splash.java
+
+###Splash.java
 
 >###LAYOUT:
-activity_splash.xml
+
+###activity_splash.xml
 
 >###Attività principale richiamata alla partenza dell'applicazione, Splash.java crea  un ```MediaPlayer```, un ```ImageButton``` e una variabile ```Boolean``` inizializzata a ```false```.
+###Il motore di tutte le attività si trova nel file ```AndroidManifest.xml``` dove appunto, l'attività ```Splash.java``` è stata posta quale ```android.intent.action.MAIN``` nella categoria ```android.intent.category.LAUNCHER```, cioè la prima ad essere richiamata alla partenza dell'applicazione.
 
+###AndroidManifest.xml (estratto)
+
+```xml
+<activity
+    android:name="it.keyorchestra.registrowebapp.Splash"
+    android:label="@string/app_name" >
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity>
+```
+
+>###Vengono importate varie classi necessarie al runtime dell'applicazione...
+
+###Splash.java
 ```java
 
 package it.keyorchestra.registrowebapp;
@@ -29,27 +49,32 @@ import android.view.View;
 import android.widget.ImageButton;
 
 
-public class Splash extends Activity {
+
 ```
 
->###=> Splash.java crea  un ```MediaPlayer```, un ```ImageButton``` e una variabile ```Boolean``` inizializzata a ```false```.
+>###=> La classe ```Splash.java``` crea  un ```MediaPlayer```, un ```ImageButton``` e una variabile ```Boolean``` inizializzata a ```false```.
 
->###=> Viene poi richiamata ```onCreate() {}``` che linka il codice java al layout ```activity_splash.xml``` tramite identificativo di risorsa ```R.layout.activity_splash``` 
+```java
+public class Splash extends Activity {
+  MediaPlayer splash_song;
+  ImageButton startButton;
+  Boolean started = false;
+```
+
+>###=> Viene poi richiamata ```onCreate() {}``` che linka il codice java al layout ```activity_splash.xml``` tramite identificativo di risorsa ```R.layout.activity_splash```
 ####(il file ```R.java```creato automaticamente dall`ide fa da ponte tra il codice java _[controller]_ e l'aspetto visuale dell'applicativo _[view]_ tramite gli *id* contenuti in questo file.)
 
 ###_Non manomettere mai! i files nella cartella ```gen/```_ tra cui R.java
 
-
 ```java
-  MediaPlayer splash_song;
-  ImageButton startButton;
-  Boolean started = false;
-
   @Override
   protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     setContentView(R.layout.activity_splash);
+```
+>###Viene quindi inizializzata la risorsa ```MediaPLayer```...
 
+```java
     splash_song = MediaPlayer.create(Splash.this, R.raw.splash_sound_3);
 
     SharedPreferences getPrefs = PreferenceManager
