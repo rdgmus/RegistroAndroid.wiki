@@ -21,8 +21,8 @@ mysql_close();
 ?>
 ```
 
->####1.3. Resolve android.os.NetworkOnMainThreadException into onCreate(){} matted
-
+>####1.4. Resolve android.os.NetworkOnMainThreadException into onCreate(){} matted
+Vedi punto [2.](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
 ***
 
 ###2.  android.os.NetworkOnMainThreadException
