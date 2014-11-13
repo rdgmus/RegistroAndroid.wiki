@@ -8,7 +8,8 @@
 You must have:
 >####1.2. XAMPP installed with server Apache and MySQL server running
 
->####1.3. Php file for testing under ```htdocs/``` (our name: mySqlAndroidTest.php)
+>####1.3. Php file for testing under ```htdocs/```
+(our name: mySqlAndroidTest.php)
 ```php
 <?php
 mysql_connect("localhost","root","myzconun");
@@ -22,10 +23,10 @@ mysql_close();
 ```
 
 >####1.4. Resolve android.os.NetworkOnMainThreadException into onCreate(){} matted
-Vedi punto [[2.](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)]
+Vedi punto [2.](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
 
 >####1.5. Call mysqlAndroidTest()
-Post a request to server Apache calling php file created on [[1.3.](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#13-php-file-for-testing-under-htdocs-our-name-mysqlandroidtestphp)]
+Post a request to server Apache calling php file created on [1.3.](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#13-php-file-for-testing-under-htdocs)
 which make a call to MySQL database, receive response data end return to calling client as JSON encoded nameValuePairs
 
 ```java
