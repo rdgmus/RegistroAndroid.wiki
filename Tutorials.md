@@ -1,7 +1,11 @@
 #Tutorials
 ***
+
 ###1.  android-connecting-to-server-mysql
->####1.1 Good tutorial here
+>####1.1. Good tutorial here
+[android-connecting-to-server-mysql](http://m-zeeshanarif.blogspot.it/2013/05/android-connecting-to-server-mysql.html)
+>####1.2. XAMPP installed with server Apache and MySQL server running
+***
 
 ###2.  android.os.NetworkOnMainThreadException
 How to resolve...
