@@ -9,5 +9,5 @@
 ####1. [Splash](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
 
 ##Tutorials:
-####1. [android-connecting-to-server-mysql](http://m-zeeshanarif.blogspot.it/2013/05/android-connecting-to-server-mysql.html)
+####1. [android-connecting-to-server-mysql](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#1--android-connecting-to-server-mysql)
 ####2. [android.os.NetworkOnMainThreadException](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
