@@ -1,4 +1,4 @@
-#Tutorials 
+#Tutorials
 [Home](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
 ***
 
@@ -108,7 +108,7 @@ private void mysqlAndroidTest() {
 Toast.makeText(getBaseContext(), "Ruolo: " + ruolo,
 		Toast.LENGTH_LONG).show();
 ```
-
+[<=back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
 
 ***
 
@@ -132,3 +132,4 @@ super.onCreate(savedInstanceState);
 		StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();
 		StrictMode.setThreadPolicy(policy);
 ```
+[<=back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
