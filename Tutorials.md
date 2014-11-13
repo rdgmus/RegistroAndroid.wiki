@@ -7,6 +7,22 @@
 
 You must have:
 >####1.2. XAMPP installed with server Apache and MySQL server running
+
+>####1.3. Php file for testing under ```htdocs/``` (our name: mySqlAndroidTest.php)
+```php
+<?php
+mysql_connect("localhost","root","myzconun");
+mysql_select_db("scuola");
+$sql=mysql_query("SELECT `id_ruolo`, `ruolo` FROM `ruoli_utenti` WHERE 1");
+while($row=mysql_fetch_assoc($sql))
+	$output[]=$row;
+print(json_encode($output));// this will print the output in json
+mysql_close();
+?>
+```
+
+>####1.3. Resolve android.os.NetworkOnMainThreadException into onCreate(){} matted
+
 ***
 
 ###2.  android.os.NetworkOnMainThreadException
