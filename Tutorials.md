@@ -1,4 +1,5 @@
-#Tutorials [back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
+#Tutorials 
+[Home](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
 ***
 
 ###1.  android-connecting-to-server-mysql
