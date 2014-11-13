@@ -23,6 +23,91 @@ mysql_close();
 
 >####1.4. Resolve android.os.NetworkOnMainThreadException into onCreate(){} matted
 Vedi punto [2.](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
+
+>####1.5. Call mysqlAndroidTest()
+Post a request to server Apache calling php file on [1.3.]
+which make a call to MySQL database, receive response data end return to calling client as JSON encoded nameValuePairs
+
+```java
+private void mysqlAndroidTest() {
+		JSONArray jArray = null;
+
+		String result = null;
+
+		StringBuilder sb = null;
+
+		InputStream is = null;
+
+		ArrayList<NameValuePair> nameValuePairs = new ArrayList<NameValuePair>();
+		// http post
+		try {
+			HttpClient httpclient = new DefaultHttpClient();
+
+			// Why to use 10.0.2.2 http://localhost/mySqlAndroidTest.php
+			HttpPost httppost = new HttpPost(
+					"http://192.168.0.215/mySqlAndroidTest.php");
+			httppost.setEntity(new UrlEncodedFormEntity(nameValuePairs));
+			HttpResponse response = httpclient.execute(httppost);
+			HttpEntity entity = response.getEntity();
+			is = entity.getContent();
+		} catch (Exception e) {
+			Toast.makeText(getApplicationContext(),
+					"Error in http connection: " + e.toString(),
+					Toast.LENGTH_SHORT).show();
+			// Log.e("log_tag", "Error in http connection"+e.toString());
+		}
+		// convert response to string
+		try {
+			BufferedReader reader = new BufferedReader(new InputStreamReader(
+					is, "iso-8859-1"), 8);
+			sb = new StringBuilder();
+			sb.append(reader.readLine() + "\n");
+
+			String line = "0";
+			while ((line = reader.readLine()) != null) {
+				sb.append(line + "\n");
+			}
+			is.close();
+			result = sb.toString();
+		} catch (Exception e) {
+			Toast.makeText(getApplicationContext(),
+					"Error converting result: " + e.toString(),
+					Toast.LENGTH_SHORT).show();
+			// Log.e("log_tag", "Error converting result "+e.toString());
+		}
+
+		String ruolo;
+		try {
+			jArray = new JSONArray(result);
+			JSONObject json_data = null;
+			for (int i = 0; i < jArray.length(); i++) {
+				json_data = jArray.getJSONObject(i);
+				ruolo = json_data.getString("ruolo");// here "ruolo" is
+														// the column
+														// name in
+														// database
+				Toast.makeText(getBaseContext(), "Ruolo: " + ruolo,
+						Toast.LENGTH_LONG).show();
+			}
+		} catch (JSONException e1) {
+			Toast.makeText(getBaseContext(), "No Data Found", Toast.LENGTH_LONG)
+					.show();
+		} catch (ParseException e1) {
+			e1.printStackTrace();
+		}
+	}
+
+
+```
+
+>####1.6. Do something with data...
+
+```java
+Toast.makeText(getBaseContext(), "Ruolo: " + ruolo,
+		Toast.LENGTH_LONG).show();
+```
+
+
 ***
 
 ###2.  android.os.NetworkOnMainThreadException
@@ -31,17 +116,17 @@ How to resolve...
 ```java
 @SuppressLint("NewApi")
 public class TableListExpActivity extends Activity {
-``` 
+```
 >####2.2. @SuppressLint("NewApi") tag on onCreate(){} function
 ```java
 @SuppressLint("NewApi")
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
-``` 
+```
 >####2.3. StrictMode.ThreadPolicy recall after setContentView()
 ```java
 super.onCreate(savedInstanceState);
 		setContentView(R.layout.table_list_exp);
 		StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();
-		StrictMode.setThreadPolicy(policy); 
-``` 
+		StrictMode.setThreadPolicy(policy);
+```
