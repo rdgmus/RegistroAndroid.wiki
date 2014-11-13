@@ -25,7 +25,7 @@ mysql_close();
 Vedi punto [[2.]](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
 
 >####1.5. Call mysqlAndroidTest()
-Post a request to server Apache calling php file on [1.3.]
+Post a request to server Apache calling php file on [[1.3.]](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#13-php-file-for-testing-under-htdocs-our-name-mysqlandroidtestphp)
 which make a call to MySQL database, receive response data end return to calling client as JSON encoded nameValuePairs
 
 ```java
