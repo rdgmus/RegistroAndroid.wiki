@@ -2,7 +2,7 @@
 [Home](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
 ***
 
-###1.  android-connecting-to-server-mysql
+###1.  Android-connecting-to-server-mysql using PHP
 >####1.1. Good tutorial here
 [android-connecting-to-server-mysql](http://m-zeeshanarif.blogspot.it/2013/05/android-connecting-to-server-mysql.html)
 
