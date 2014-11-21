@@ -5,9 +5,13 @@
 
 
 ###Registro Elettronico per Android: Platform 4.4.2 API level 19
-##Index:
+##Indice argomenti:
 ####1. [Splash](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
 
-##Tutorials:
+##Tutorials (link utili):
 ####1. [android-connecting-to-server-mysql](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#1--android-connecting-to-server-mysql)
-####2. [android.os.NetworkOnMainThreadException](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
+####2. [How to resolve: android.os.NetworkOnMainThreadException with @SuppressLint("NewApi")](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
+
+####3. [How to send Emails in Background](http://macmaker.blogspot.it/2012/04/send-emails-in-background-in.html)
+
+#####3.1. [javamail-android](https://code.google.com/p/javamail-android/downloads/list)

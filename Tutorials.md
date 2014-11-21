@@ -113,7 +113,7 @@ Toast.makeText(getBaseContext(), "Ruolo: " + ruolo,
 ***
 
 ###2.  android.os.NetworkOnMainThreadException
-How to resolve...
+How to resolve...@SuppressLint("NewApi")
 >####2.1. @SuppressLint("NewApi") tag on Class declaration
 ```java
 @SuppressLint("NewApi")
