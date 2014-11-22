@@ -8,6 +8,7 @@
 
 
 #Splash  
+![splash](images/screenshot.6.png)
 ```ruby
  Analisi del codice
 ```
