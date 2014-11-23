@@ -54,7 +54,7 @@ private SharedPreferences getPrefs;
 ##onCreate(){}:
 
 ###Layout
-(vedi [fig.1])
+(vedi [fig.1](https://github.com/rdgmus/RegistroAndroid/wiki/Login#login))
 ```java
 setContentView(R.layout.activity_login);
 ```
