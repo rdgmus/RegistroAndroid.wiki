@@ -8,11 +8,11 @@
 ##Indice Activity:
 ####1. [Splash](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
 
-####2. [TableListExpActivity](TableListExpActivity.md)
+####2. [TableListExpActivity](https://github.com/rdgmus/RegistroAndroid/wiki/TableListExpActivity)
 
-####3. [Login](Login.md)
+####3. [Login](https://github.com/rdgmus/RegistroAndroid/wiki/Login)
 
-####4. [Iscrizione](Iscrizione.md)
+####4. [Iscrizione](https://github.com/rdgmus/RegistroAndroid/wiki/Iscrizione)
 
 ##Tutorials (link utili):
 ####1. [android-connecting-to-server-mysql](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#1--android-connecting-to-server-mysql)
