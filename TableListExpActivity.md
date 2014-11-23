@@ -8,3 +8,5 @@
 
 #TableListExpActivity  
 ![TableListExpActivity](images/screenshot.png)
+
+>Per il momento non affrontiamo questa analisi essendo molto più complicata dal punto di vista formale. Introduce altri concetti della programmazione in Android che svilupperemo in seguito.
