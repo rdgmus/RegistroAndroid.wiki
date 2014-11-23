@@ -1,5 +1,3 @@
-
-
 #RegistroAndroid ![under development](https://raw.githubusercontent.com/rdgmus/Luxemburg/master/images/under%20development.png)
 
 

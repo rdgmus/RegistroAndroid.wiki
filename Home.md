@@ -5,9 +5,14 @@
 
 
 ###Registro Elettronico per Android: Platform 4.4.2 API level 19
-##Indice argomenti:
+##Indice Activity:
 ####1. [Splash](https://github.com/rdgmus/RegistroAndroid/wiki/Splash)
 
+####2. [TableListExpActivity](TableListExpActivity.md)
+
+####3. [Login](Login.md)
+
+####4. [Iscrizione](Iscrizione.md)
 
 ##Tutorials (link utili):
 ####1. [android-connecting-to-server-mysql](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#1--android-connecting-to-server-mysql)
