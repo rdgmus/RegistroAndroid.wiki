@@ -18,9 +18,14 @@
 ####4. [Iscrizione](https://github.com/rdgmus/RegistroAndroid/wiki/Iscrizione)
 
 ##Tutorials (link utili):
+
 ####1. [android-connecting-to-server-mysql](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#1--android-connecting-to-server-mysql)
 ####2. [How to resolve: android.os.NetworkOnMainThreadException with @SuppressLint("NewApi")](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#2--androidosnetworkonmainthreadexception)
 
 ####3. [How to send Emails in Background](http://macmaker.blogspot.it/2012/04/send-emails-in-background-in.html)
 
-#####3.1. [javamail-android](https://code.google.com/p/javamail-android/downloads/list)
+>#####3.1. [javamail-android](https://code.google.com/p/javamail-android/downloads/list)
+
+####4. [Android Sending Email](http://www.tutorialspoint.com/android/android_sending_email.htm)
+
+####5. [Android Date Picker Example](http://examples.javacodegeeks.com/android/core/ui/datepicker/android-date-picker-example/)
