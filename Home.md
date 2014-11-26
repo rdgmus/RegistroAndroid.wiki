@@ -29,3 +29,7 @@
 ####4. [Android Sending Email](http://www.tutorialspoint.com/android/android_sending_email.htm)
 
 ####5. [Android Date Picker Example](http://examples.javacodegeeks.com/android/core/ui/datepicker/android-date-picker-example/)
+
+####6 [RETRIEVE DATA FROM MYSQL DATABASE USING PHP AND DISPLAYING IT BY TABLEVIEW IN ANDROID](http://www.geeks.gallery/retrieve-data-from-mysql-database-using-php-and-displaying-it-by-tableview-in-android/)
+
+####7 [Android TabWidget Example](http://www.learn-android-easily.com/2013/07/android-tabwidget-example.html)
