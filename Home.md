@@ -17,6 +17,9 @@
 
 ####4. [Iscrizione](https://github.com/rdgmus/RegistroAndroid/wiki/Iscrizione)
 
+##Video
+[RegistroAndroid playlist](http://www.youtube.com/playlist?list=PLWXRGffM6Tl4_b0FEWM9ljSVypMAse5bZ)
+
 ##Tutorials (link utili):
 
 ####1. [android-connecting-to-server-mysql](https://github.com/rdgmus/RegistroAndroid/wiki/Tutorials#1--android-connecting-to-server-mysql)
@@ -35,3 +38,5 @@
 ####7 [Android TabWidget Example](http://www.learn-android-easily.com/2013/07/android-tabwidget-example.html)
 
 ####8 [CREATING DYNAMIC SCROLLABLE FIXED-HEADER TABLES IN ANDROID](http://www.entreotrascosas.net/creating-dynamic-scrollable-fixed-header-tables-in-android/)
+
+####9 [RadioGroup selection Changed Listener](http://www.java2s.com/Code/Android/UI/RadioGroupselectionChangedListener.htm)
