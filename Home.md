@@ -18,7 +18,7 @@
 ####4. [Iscrizione](https://github.com/rdgmus/RegistroAndroid/wiki/Iscrizione)
 
 ##Video
-[RegistroAndroid playlist](http://www.youtube.com/playlist?list=PLWXRGffM6Tl4_b0FEWM9ljSVypMAse5bZ)
+##![](images/YouTube.png)[RegistroAndroid playlist](http://www.youtube.com/playlist?list=PLWXRGffM6Tl4_b0FEWM9ljSVypMAse5bZ)
 
 ##Tutorials (link utili):
 
