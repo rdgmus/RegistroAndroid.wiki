@@ -40,3 +40,5 @@
 ####8 [CREATING DYNAMIC SCROLLABLE FIXED-HEADER TABLES IN ANDROID](http://www.entreotrascosas.net/creating-dynamic-scrollable-fixed-header-tables-in-android/)
 
 ####9 [RadioGroup selection Changed Listener](http://www.java2s.com/Code/Android/UI/RadioGroupselectionChangedListener.htm)
+
+####10 [Can I use the MySQL Load Image command to store images in my database?](https://support.tigertech.net/mysql-load-image)
