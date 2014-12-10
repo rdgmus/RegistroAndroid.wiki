@@ -132,4 +132,10 @@ super.onCreate(savedInstanceState);
 		StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();
 		StrictMode.setThreadPolicy(policy);
 ```
+
+###3. Sharing Simple Data
+>One of the great things about Android applications is their ability to communicate and integrate with each other. Why reinvent functionality that is not core to your application when it already exists in another application?
+
+##[Sharing Simple Data](https://developer.android.com/training/sharing/index.html)
+
 [<=back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
