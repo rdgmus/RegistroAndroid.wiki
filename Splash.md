@@ -12,6 +12,7 @@
 ```ruby
 State Machine
 ```
+![SPLASH STATE MACHINE](https://raw.githubusercontent.com/rdgmus/RegistroAndroid/master/uml/Splash.png)
 
 ```ruby
  Analisi del codice
