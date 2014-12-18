@@ -133,9 +133,29 @@ super.onCreate(savedInstanceState);
 		StrictMode.setThreadPolicy(policy);
 ```
 
+Un altro modo, altrettanto valido e ancora migliore è lanciare un AsyncTask con l'istruzione :
+
+```java
+new LoadScuoleTask().execute();
+
+```
+la quale lancia un task asincrono slegato dal thread principale che permette di risolvere gli accessi alla rete quando si lancia un Intent nuovo, nella  fase di creazione del layout dell'Activity relativa.
+
 ###3. Sharing Simple Data
 >One of the great things about Android applications is their ability to communicate and integrate with each other. Why reinvent functionality that is not core to your application when it already exists in another application?
 
 ##[Sharing Simple Data](https://developer.android.com/training/sharing/index.html)
+
+###4. TimePickerDialog and CalendarView widget
+
+>A dialog is usually a small window that appears in front of the current Activity. The underlying Activity loses focus and the dialog accepts all user interaction. Dialogs are normally used for notifications that should interupt the user and to perform short tasks that directly relate to the application in progress (such as a progress bar or a login prompt).
+
+##[MySampleCode](http://www.mysamplecode.com/2011/10/android-datepickerdialog.html)
+
+###5. REGULAR EXPRESSIONS
+
+>Un tool online che permette di testare le espressioni regolari e provare le stringhe che  l'espressione regolare riconosce.
+
+##[REGULAR EXPRESSIONS](https://www.regex101.com/)
 
 [<=back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
