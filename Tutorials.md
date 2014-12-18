@@ -152,7 +152,7 @@ la quale lancia un task asincrono slegato dal thread principale che permette di 
 
 ##[MySampleCode](http://www.mysamplecode.com/2011/10/android-datepickerdialog.html)
 
-###5. REGULAR EXPRESSIONS
+###5. REGULAR EXPRESSIONS - PHP JAVASCRIPT PYTHON
 
 >Un tool online che permette di testare le espressioni regolari e provare le stringhe che  l'espressione regolare riconosce.
 
