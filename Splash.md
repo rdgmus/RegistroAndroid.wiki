@@ -16,7 +16,7 @@ State Machine
 ```ruby
 MySQL Tables
 ```
-
+![logintablesregistroandroid](https://cloud.githubusercontent.com/assets/9578164/5478674/8ef498fa-8636-11e4-9a1e-719f77ad653b.png)
 
 ```ruby
  Analisi del codice
