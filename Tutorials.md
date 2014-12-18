@@ -158,4 +158,10 @@ la quale lancia un task asincrono slegato dal thread principale che permette di 
 
 ##[REGULAR EXPRESSIONS](https://www.regex101.com/)
 
+###6. Regular Expression Test Page for Java
+
+>Per testare le espressioni regolari e tradurle in JAVA String
+
+##[Regular Expression Test Page for Java](http://www.regexplanet.com/advanced/java/index.html) 
+
 [<=back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
