@@ -162,6 +162,22 @@ la quale lancia un task asincrono slegato dal thread principale che permette di 
 
 >Per testare le espressioni regolari e tradurle in JAVA String
 
-##[Regular Expression Test Page for Java](http://www.regexplanet.com/advanced/java/index.html) 
+##[Regular Expression Test Page for Java](http://www.regexplanet.com/advanced/java/index.html)
+
+###7. k2pdfopt
+
+>Preparazione di file PDF per la Conversione in EPUB: speciale per PDF a più colonne
+
+##[k2pdfopt](http://www.willus.com/k2pdfopt/)
+
+###8. Calibre
+
+>Software per la conversione di file PDF in EPUB o per realizzare il tuo primo eBook
+
+##[Calibre](http://calibre-ebook.com/)
+
+###9. How To Quickly Split A PDF And Extract Pages On Mac OS X
+
+##[Quickly Split A PDF](https://www.youtube.com/watch?v=DLkqUpijmpE)
 
 [<=back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
