@@ -152,11 +152,13 @@ la quale lancia un task asincrono slegato dal thread principale che permette di 
 
 ##[MySampleCode](http://www.mysamplecode.com/2011/10/android-datepickerdialog.html)
 
-###5. REGULAR EXPRESSIONS - PHP JAVASCRIPT PYTHON
+#REGULAR EXPRESSIONS
+
+###5. REGULAR EXPRESSIONS tester - PHP JAVASCRIPT PYTHON
 
 >Un tool online che permette di testare le espressioni regolari e provare le stringhe che  l'espressione regolare riconosce.
 
-##[REGULAR EXPRESSIONS](https://www.regex101.com/)
+##[REGULAR EXPRESSIONS tester](https://www.regex101.com/)
 
 ###6. Regular Expression Test Page for Java
 
@@ -164,20 +166,40 @@ la quale lancia un task asincrono slegato dal thread principale che permette di 
 
 ##[Regular Expression Test Page for Java](http://www.regexplanet.com/advanced/java/index.html)
 
-###7. k2pdfopt
+#eBook utilties
 
->Preparazione di file PDF per la Conversione in EPUB: speciale per PDF a più colonne
-
-##[k2pdfopt](http://www.willus.com/k2pdfopt/)
-
-###8. Calibre
+###7. Calibre
 
 >Software per la conversione di file PDF in EPUB o per realizzare il tuo primo eBook
 
 ##[Calibre](http://calibre-ebook.com/)
 
+###8. Sigil
+
+>Sigil is a multi-platform EPUB ebook
+
+##[Sigil](https://code.google.com/p/sigil/)
+
+
+#PDF utilities
 ###9. How To Quickly Split A PDF And Extract Pages On Mac OS X
 
+>Spezzare un PDF per estrarre parti del documento originale tramite anteprima di Mac OSX su YouTUBE
+
 ##[Quickly Split A PDF](https://www.youtube.com/watch?v=DLkqUpijmpE)
+
+###10. pdftk command-line program
+
+>This pdftk manual documents all of its options and operations. Please consult our tutorials for some friendlier explanations. Pdftk is a command-line program, so you should use your computer terminal or command prompt to try these examples.
+
+##[pdftk Server Manual](https://www.pdflabs.com/docs/pdftk-man-page/)
+
+###11. k2pdfopt
+
+>Preparazione di file PDF per la Conversione in EPUB: speciale per PDF a più colonne
+
+##[k2pdfopt](http://www.willus.com/k2pdfopt/)
+
+
 
 [<=back](https://github.com/rdgmus/RegistroAndroid/wiki#tutorials)
